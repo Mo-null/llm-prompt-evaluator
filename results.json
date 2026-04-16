@@ -1,53 +1,53 @@
 {
     "medical.txt": {
         "zero_shot": {
-            "output": "Here's a summary of the text with key points:\n\n**Summary:**\nRecent public health research, based on a decade-long study, highlights the crucial role of consistent moderate physical activity (at least 150 minutes per week) in overall health. Specifically, it significantly reduces the risk of cardiovascular diseases, improves heart health, lowers stress levels, and mitigates symptoms of anxiety and depression. Despite these benefits, a challenge remains in individuals maintaining regular exercise due to lifestyle constraints.\n\n**Key Points:**\n\n*   Consistent physical activity is crucial for reducing the risk of cardiovascular diseases.\n*   Engaging in at least 150 minutes of moderate exercise per week significantly improves heart health and lowers stress.\n*   Physical activity also provides mental health benefits, including reduced anxiety and depression.\n*   These findings stem from a decade-long public health research study.\n*   A noted challenge is individuals struggling to maintain regular exercise due to lifestyle constraints.",
+            "output": "Here's a summary of the text and its key points:\n\n**Summary:**\nRecent public health research, conducted over a decade, underscores the critical role of consistent moderate physical activity (at least 150 minutes per week) in significantly reducing the risk of cardiovascular diseases. The study found that such activity leads to improved heart health, lower stress levels, and notable mental health benefits like reduced anxiety and depression. Despite these clear advantages, a significant challenge remains in individuals' ability to sustain regular exercise due to lifestyle constraints.\n\n**Key Points:**\n*   **Cardiovascular Health:** Consistent physical activity is crucial for reducing the risk of cardiovascular diseases.\n*   **Recommended Dosage & Benefits:** Engaging in at least 150 minutes per week of moderate exercise leads to improved heart health and lower stress levels.\n*   **Mental Health Advantages:** Regular exercise also provides significant mental health benefits, including reduced anxiety and depression.\n*   **Implementation Challenge:** Many individuals struggle to maintain regular exercise routines due to lifestyle constraints, despite the clear benefits.",
             "score": 0,
-            "judge_score": 8
+            "judge_score": 9
         },
         "few_shot": {
-            "output": "ERROR: QUOTA",
-            "score": 0,
-            "judge_score": 5
+            "output": "Executive Summary:\nRecent research highlights that consistent physical activity significantly reduces the risk of cardiovascular diseases, improves heart health, and lowers stress, while also offering mental health benefits like reduced anxiety and depression. Despite these advantages, many individuals face challenges in maintaining regular exercise.\n\nKey Points:\n- Consistent physical activity significantly reduces the risk of cardiovascular diseases.\n- Moderate exercise (at least 150 minutes per week) improves heart health and lowers stress levels.\n- Physical activity also provides mental health benefits, including reduced anxiety and depression.\n- Many individuals struggle to maintain regular exercise due to lifestyle constraints.",
+            "score": 5,
+            "judge_score": 7
         },
         "advanced": {
-            "output": "ERROR: QUOTA",
-            "score": 0,
-            "judge_score": 5
+            "output": "Executive Summary:\nRecent public health research definitively links consistent moderate physical activity to a significant reduction in cardiovascular disease risk and improved heart health. The decade-long study also found substantial mental health benefits, including lower stress, anxiety, and depression. However, widespread lifestyle constraints pose a significant challenge to individuals maintaining regular exercise routines despite these proven advantages.\n\nKey Points:\n*   Consistent physical activity is crucial for reducing the risk of cardiovascular diseases.\n*   Engaging in at least 150 minutes of moderate exercise per week significantly improves heart health and lowers stress levels.\n*   Research highlights additional benefits for mental health, specifically reducing anxiety and depression.\n*   A notable implication is that many individuals face difficulties maintaining regular exercise due to lifestyle constraints, despite the proven health advantages.",
+            "score": 5,
+            "judge_score": 9
         }
     },
     "news.txt": {
         "zero_shot": {
-            "output": "ERROR: QUOTA",
-            "score": 0,
-            "judge_score": 5
+            "output": "Here's a summary of the text with key points:\n\n**Summary:**\nA major global technology company has announced a large-scale reduction of over 10,000 employees. This decision is driven by factors such as declining revenues, increased competition, and a strategic shift towards artificial intelligence and automation, with executives aiming to improve efficiency and focus on high-growth areas. However, critics are raising concerns about the company's corporate responsibility and employee welfare, especially amidst current economic uncertainties.\n\n**Key Points:**\n\n*   **Significant Layoffs:** A leading global technology company is cutting over 10,000 jobs.\n*   **Reasons for Layoffs:** The decision is attributed to declining revenues, increased competition, and a strategic pivot towards AI and automation.\n*   **Company's Goal:** The company aims to improve efficiency and focus on high-growth areas through this restructuring.\n*   **Criticism and Concerns:** Critics are questioning the company's corporate responsibility and employee welfare, particularly during uncertain economic times.",
+            "score": 1,
+            "judge_score": 6
         },
         "few_shot": {
-            "output": "ERROR: QUOTA",
-            "score": 0,
-            "judge_score": 5
+            "output": "Executive Summary:\nA major global technology company announced layoffs for over 10,000 employees, attributing the decision to declining revenues, increased competition, and a strategic shift toward AI. This restructuring aims to improve efficiency and focus on high-growth areas, though it has sparked concerns regarding corporate responsibility and employee welfare.\n\nKey Points:\n- Global tech company announced workforce reduction affecting over 10,000 employees.\n- Reasons for layoffs include declining revenues and increased competition.\n- Company is strategically shifting focus towards artificial intelligence and automation.\n- The restructuring aims to improve efficiency and prioritize high-growth areas.\n- Critics raise concerns about corporate responsibility and employee welfare.",
+            "score": 6,
+            "judge_score": 7
         },
         "advanced": {
-            "output": "ERROR: QUOTA",
-            "score": 0,
-            "judge_score": 5
+            "output": "Executive Summary:\nA major global technology company announced significant workforce reductions affecting over 10,000 employees, citing declining revenues, increased competition, and a strategic pivot towards artificial intelligence and automation. This restructuring aims to enhance efficiency and focus on high-growth sectors. However, the decision has sparked debate regarding corporate responsibility and employee welfare during uncertain economic times.\n\nKey Points:\n*   A leading global technology company implemented workforce reductions impacting over 10,000 employees.\n*   Drivers for the layoffs include declining revenues and heightened market competition.\n*   The company is strategically shifting its focus towards artificial intelligence and automation.\n*   Management frames the layoffs as a restructuring effort to improve efficiency and concentrate on high-growth areas.\n*   Critics have raised concerns regarding corporate responsibility and the welfare of employees amidst economic uncertainty.",
+            "score": 6,
+            "judge_score": 9
         }
     },
     "tech.txt": {
         "zero_shot": {
-            "output": "ERROR: QUOTA",
-            "score": 0,
-            "judge_score": 5
+            "output": "Here's a summary and key points of the text:\n\n**Summary:**\nThe system experienced repeated service failures, specifically ERROR 503 responses, caused by server overload during peak traffic hours. Automated retry attempts were unsuccessful due to the persistent high load. This incident underscores the critical need for improved load balancing, enhanced scalability planning, and robust real-time monitoring to prevent future service disruptions.\n\n**Key Points:**\n*   **Problem:** Repeated service failures, evidenced by ERROR 503 responses.\n*   **Root Cause:** Server overload during peak traffic hours.\n*   **Ineffective Mitigation:** Automated retries failed due to persistent high load.\n*   **Required Improvements:**\n    *   Improved load balancing.\n    *   Enhanced scalability planning.\n    *   Robust real-time monitoring.",
+            "score": 1,
+            "judge_score": 8
         },
         "few_shot": {
-            "output": "ERROR: QUOTA",
-            "score": 0,
-            "judge_score": 5
+            "output": "Executive Summary:\nRepeated service failures during peak traffic hours were caused by server overload, leading to ERROR 503 responses and failed automated retries. This incident underscores the necessity for improved load balancing, scalability planning, and real-time monitoring to prevent future disruptions.\n\nKey Points:\n- Repeated service failures occurred due to server overload during peak traffic\n- ERROR 503 responses indicate the backend infrastructure's inability to handle requests\n- Automated retries failed due to persistent high load\n- Incident highlights the need for improved load balancing, scalability planning, and real-time monitoring",
+            "score": 5,
+            "judge_score": 6
         },
         "advanced": {
-            "output": "ERROR: QUOTA",
-            "score": 0,
-            "judge_score": 5
+            "output": "Executive Summary:\nRepeated service failures occurred during peak traffic hours due to severe server overload, evidenced by widespread ERROR 503 responses and the failure of automated retry attempts. This highlights critical limitations in the backend infrastructure's capacity to efficiently handle incoming requests. Urgent implementation of improved load balancing, comprehensive scalability planning, and enhanced real-time monitoring is imperative to prevent future service disruptions.\n\nKey Points:\n- Repeated service failures observed during peak traffic periods due to persistent server overload.\n- Widespread ERROR 503 responses confirm the backend infrastructure's inability to efficiently process incoming requests.\n- Automated retry mechanisms failed to mitigate the issues, indicating the severity and persistence of the high load.\n- Critical need for enhanced load balancing strategies, robust scalability planning, and continuous real-time monitoring to ensure future service stability.",
+            "score": 5,
+            "judge_score": 10
         }
     }
 }
