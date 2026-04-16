@@ -1,0 +1,53 @@
+{
+    "medical.txt": {
+        "zero_shot": {
+            "output": "Here's a summary of the text with key points:\n\n**Summary:**\nRecent public health research, based on a decade-long study, highlights the crucial role of consistent moderate physical activity (at least 150 minutes per week) in overall health. Specifically, it significantly reduces the risk of cardiovascular diseases, improves heart health, lowers stress levels, and mitigates symptoms of anxiety and depression. Despite these benefits, a challenge remains in individuals maintaining regular exercise due to lifestyle constraints.\n\n**Key Points:**\n\n*   Consistent physical activity is crucial for reducing the risk of cardiovascular diseases.\n*   Engaging in at least 150 minutes of moderate exercise per week significantly improves heart health and lowers stress.\n*   Physical activity also provides mental health benefits, including reduced anxiety and depression.\n*   These findings stem from a decade-long public health research study.\n*   A noted challenge is individuals struggling to maintain regular exercise due to lifestyle constraints.",
+            "score": 0,
+            "judge_score": 8
+        },
+        "few_shot": {
+            "output": "ERROR: QUOTA",
+            "score": 0,
+            "judge_score": 5
+        },
+        "advanced": {
+            "output": "ERROR: QUOTA",
+            "score": 0,
+            "judge_score": 5
+        }
+    },
+    "news.txt": {
+        "zero_shot": {
+            "output": "ERROR: QUOTA",
+            "score": 0,
+            "judge_score": 5
+        },
+        "few_shot": {
+            "output": "ERROR: QUOTA",
+            "score": 0,
+            "judge_score": 5
+        },
+        "advanced": {
+            "output": "ERROR: QUOTA",
+            "score": 0,
+            "judge_score": 5
+        }
+    },
+    "tech.txt": {
+        "zero_shot": {
+            "output": "ERROR: QUOTA",
+            "score": 0,
+            "judge_score": 5
+        },
+        "few_shot": {
+            "output": "ERROR: QUOTA",
+            "score": 0,
+            "judge_score": 5
+        },
+        "advanced": {
+            "output": "ERROR: QUOTA",
+            "score": 0,
+            "judge_score": 5
+        }
+    }
+}
